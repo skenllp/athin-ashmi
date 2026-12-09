@@ -2,7 +2,7 @@
    RESPONSIVE.CSS — all breakpoints
    ========================================================================== */
 
-/* ===== MOBILE BACKGROUND SWAP — gate-portrait.png for gate, portrait-hero.png for hero ===== */
+/* ===== MOBILE BACKGROUND SWAP — gate-portrait.png for gate, portrait-hero.jpg for hero ===== */
 @media (max-width: 768px) {
   .gate {
     background-image:
@@ -14,7 +14,7 @@
     background-image: url('../assets/backgrounds/gate-portrait.png') !important;
   }
   .hero {
-    background-image: url('../assets/backgrounds/portrait-hero.png') !important;
+    background-image: url('../assets/backgrounds/portrait-hero.jpg') !important;
     background-position: center top !important;
   }
 }
