@@ -1193,7 +1193,7 @@ svg {
 .couple-card--bride .couple-card__parents,
 .couple-card--bride .couple-card__address,
 .couple-card--bride .couple-card__parents span {
-  color: #000 !important;
+  color: #FFFFFF;
 }
 
 .couple-card__contact {
@@ -2147,6 +2147,71 @@ button:focus-visible {
   .scroll-cue {
     bottom: 1rem;
   }
+}
+
+/* ==========================================================================
+   Wedding Attire & Pastel Color Palette Section
+   ========================================================================== */
+.attire {
+  text-align: center;
+}
+
+.attire__theme {
+  font-family: var(--font-display);
+  font-size: clamp(1.15rem, 2.6vw, 1.45rem);
+  color: var(--emerald-deep);
+  letter-spacing: 0.04em;
+  margin: 0.4rem 0 0.25rem;
+}
+
+.attire__note {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-style: italic;
+  font-size: clamp(1rem, 2.2vw, 1.15rem);
+  color: var(--ink-soft);
+  margin: 0;
+}
+
+.attire__palette {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.4rem 1.8rem;
+  max-width: 680px;
+  margin: 2rem auto 0;
+}
+
+.attire__swatch {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.55rem;
+  width: 82px;
+}
+
+.attire__color {
+  width: 62px;
+  height: 62px;
+  border-radius: 50%;
+  border: 2px solid var(--gold);
+  box-shadow:
+    inset 0 0 0 3px rgba(255, 255, 255, 0.55),
+    0 10px 24px -10px rgba(74, 23, 28, 0.25);
+  transition: transform 0.35s var(--ease), box-shadow 0.35s var(--ease);
+}
+
+.attire__swatch:hover .attire__color {
+  transform: translateY(-4px) scale(1.04);
+  box-shadow:
+    inset 0 0 0 3px rgba(255, 255, 255, 0.7),
+    0 14px 28px -10px rgba(200, 164, 77, 0.4);
+}
+
+.attire__name {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 0.88rem;
+  color: var(--ink-soft);
+  letter-spacing: 0.03em;
 }
 
 /* ==========================================================================
@@ -3345,4 +3410,177 @@ button.hero__cta {
   color: var(--gold-dark) !important;
   font-family: var(--font-script-hero);
   text-shadow: 0 2px 6px rgba(200, 164, 77, 0.2);
+}
+
+/* ===== HERO VERSE, TAG & COUNTDOWN ===== */
+.hero__inner {
+  padding-top: clamp(7.5rem, 16vh, 11rem) !important;
+  padding-bottom: 3.5rem !important;
+}
+
+.hero__names {
+  margin-top: 2.2rem !important;
+}
+
+.hero__verse {
+  margin: 2.2rem auto 0;
+  max-width: 44ch;
+  text-align: center;
+  padding: 0 1rem;
+}
+
+.hero__verse-text {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-style: italic;
+  font-size: clamp(0.98rem, 2.2vw, 1.15rem);
+  color: var(--emerald-deep);
+  line-height: 1.5;
+  margin: 0;
+}
+
+.hero__verse-ref {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 0.78rem;
+  letter-spacing: 0.26em;
+  text-transform: uppercase;
+  color: var(--gold-dark);
+  margin: 0.35rem 0 0;
+}
+
+.hero__tag {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(0.95rem, 2.2vw, 1.15rem);
+  letter-spacing: 0.14em;
+  color: var(--emerald-deep);
+  margin: 0.65rem 0 0;
+}
+
+.hero__countdown {
+  margin: 0.85rem auto 0;
+  width: min(100%, 480px);
+}
+
+.hero__countdown .countdown__grid {
+  padding: 0.95rem clamp(0.75rem, 3vw, 1.5rem);
+  background: rgba(255, 255, 255, 0.55);
+  border: 1px solid var(--gold-pale);
+  box-shadow: 0 14px 36px -20px rgba(74, 23, 28, 0.22);
+}
+
+.hero__countdown .countdown__num {
+  color: var(--emerald-deep);
+  font-size: clamp(1.45rem, 4vw, 2.1rem);
+}
+
+.hero__countdown .countdown__word {
+  color: var(--ink-soft);
+  font-size: 0.68rem;
+}
+
+a.hero__cta,
+.hero__cta {
+  color: var(--gold-dark) !important;
+  border-color: var(--gold) !important;
+  background: rgba(200, 164, 77, 0.1) !important;
+}
+
+@media (max-width: 768px) {
+  .hero__inner {
+    padding-top: clamp(9.5rem, 20vh, 13rem) !important;
+  }
+
+  .hero__names {
+    margin-top: 2rem !important;
+  }
+
+  .hero__verse {
+    margin-top: 2rem;
+  }
+}
+
+/* ===== MIXED ROYAL MAROON CARDS & ALTERNATING SECTION BACKGROUNDS ===== */
+.couple-card {
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(200, 164, 77, 0.14) 0%, transparent 65%),
+    linear-gradient(160deg, #6E232B, #4A171C) !important;
+  border-color: var(--gold) !important;
+  box-shadow: 0 22px 50px -24px rgba(74, 23, 28, 0.45);
+}
+
+.couple-card__role {
+  color: var(--gold-soft) !important;
+}
+
+.couple-card__name {
+  color: #FFFFFF !important;
+}
+
+.couple-card__relation,
+.couple-card__parents,
+.couple-card__address,
+.couple-card--bride .couple-card__name,
+.couple-card--bride .couple-card__relation,
+.couple-card--bride .couple-card__parents,
+.couple-card--bride .couple-card__address {
+  color: #FFFFFF !important;
+}
+
+.couple-card--bride .couple-card__role {
+  color: var(--gold-soft) !important;
+}
+
+.celebration-card {
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(200, 164, 77, 0.14) 0%, transparent 65%),
+    linear-gradient(160deg, #6E232B, #4A171C) !important;
+  border-color: var(--gold) !important;
+  box-shadow: 0 26px 60px -26px rgba(74, 23, 28, 0.5) !important;
+}
+
+.celebration-card__label {
+  color: var(--gold-soft) !important;
+}
+
+.celebration-card__date {
+  color: #FFFFFF !important;
+}
+
+.celebration-card__time,
+.celebration-card__venue {
+  color: #FFFFFF !important;
+}
+
+.venue__map-frame {
+  background: linear-gradient(160deg, #6E232B, #4A171C) !important;
+  border-color: var(--gold) !important;
+  color: #FFFFFF !important;
+}
+
+.venue__card-title,
+.venue__card-meta,
+.venue__map-frame p {
+  color: #FFFFFF !important;
+}
+
+.section.attire {
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(200, 164, 77, 0.12) 0%, transparent 65%),
+    linear-gradient(160deg, #6E232B, #4A171C) !important;
+  color: #FAF5EE;
+  max-width: 100%;
+  padding-inline: 1.5rem;
+}
+
+.attire .eyebrow,
+.attire .attire__note {
+  color: var(--gold-soft);
+}
+
+.attire .section-title,
+.attire .attire__theme {
+  color: #FAF5EE;
+}
+
+.attire .attire__name {
+  color: rgba(250, 245, 238, 0.9);
 }
